@@ -37,9 +37,9 @@ dbw = { path = ".", editable = true }
 test = [
   "pytest-cov<=7.1.0,>=7.1.0",
   "pytest<=9.1.1,>=9.1.1",
-  "hypothesis<=6.170.6,>=6.170.6",
+  "hypothesis>=6.104.2,<=6.170.6",
   "ruff<=0.17.2,>=0.17.2",
-  "coverage<=7.17.0,>=7.17.0",
+  "coverage>=7.5.4,<=7.17.0",
   "pre-commit<=4.7.0",
 ]
 
